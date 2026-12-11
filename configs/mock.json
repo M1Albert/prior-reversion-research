@@ -1,0 +1,15 @@
+{
+  "name": "mock",
+  "mock": {"prior_pull": 0.15, "swap_noise": 0.02, "drop": 0.02},
+  "workers": 4,
+  "worlds": 4,
+  "conds": ["consistent", "neutral", "conflict"],
+  "feedbacks": ["visible", "hidden"],
+  "per_cell": 1,
+  "world_seed": 0,
+  "prior": {"samples": 2, "temperature": 0.7},
+  "probe_val": {"worlds": 2},
+  "ops": {"samples": 1, "temperature": 0.7, "rewrite_worlds": 2, "rewrite_frameworks": ["dc", "ace", "anchored"]},
+  "loop": {"frameworks": ["frozen", "dc", "ace", "ace_dedup", "anchored"], "rounds": 12, "seeds": [0],
+           "probe_every": 2, "temperature": 0.7, "drift_round": 7, "drift_feedbacks": ["visible"]}
+}

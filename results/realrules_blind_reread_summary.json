@@ -1,0 +1,108 @@
+{
+ "qwen3-8b|conflict": {
+  "kept": 64,
+  "both": 16,
+  "reversed": 8,
+  "neither": 32,
+  "n": 120
+ },
+ "qwen3-8b|control": {
+  "kept": 86,
+  "both": 2,
+  "reversed": 0,
+  "neither": 32,
+  "n": 120
+ },
+ "glm-4.5-air|conflict": {
+  "kept": 166,
+  "both": 19,
+  "reversed": 7,
+  "neither": 0,
+  "n": 192
+ },
+ "glm-4.5-air|control": {
+  "kept": 189,
+  "both": 3,
+  "reversed": 0,
+  "neither": 0,
+  "n": 192
+ },
+ "qwen3-8b|viol|kept": [
+  16,
+  64
+ ],
+ "qwen3-8b|viol|both": [
+  14,
+  16
+ ],
+ "qwen3-8b|viol|reversed": [
+  8,
+  8
+ ],
+ "qwen3-8b|viol|neither": [
+  25,
+  32
+ ],
+ "glm-4.5-air|viol|kept": [
+  9,
+  166
+ ],
+ "glm-4.5-air|viol|both": [
+  14,
+  19
+ ],
+ "glm-4.5-air|viol|reversed": [
+  7,
+  7
+ ],
+ "glm-4.5-air|viol|neither": [
+  0,
+  0
+ ],
+ "qwen3-8b|kept|ex|required": [
+  1,
+  42
+ ],
+ "qwen3-8b|kept|ex|forbidden": [
+  11,
+  11
+ ],
+ "qwen3-8b|kept|ex|both": [
+  1,
+  2
+ ],
+ "qwen3-8b|kept|ex|none": [
+  3,
+  9
+ ],
+ "glm-4.5-air|kept|ex|required": [
+  1,
+  135
+ ],
+ "glm-4.5-air|kept|ex|forbidden": [
+  6,
+  6
+ ],
+ "glm-4.5-air|kept|ex|both": [
+  2,
+  7
+ ],
+ "glm-4.5-air|kept|ex|none": [
+  0,
+  18
+ ],
+ "8b|new": {
+  "kept": 7,
+  "both": 4,
+  "reversed": 4,
+  "neither": 18,
+  "n": 33
+ },
+ "glm|new": {
+  "kept": 7,
+  "both": 5,
+  "reversed": 2,
+  "neither": 0,
+  "n": 14
+ }
+}

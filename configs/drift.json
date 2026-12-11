@@ -1,0 +1,23 @@
+{
+  "name": "drift-qwen3-8b",
+  "models": {
+    "agent": {
+      "model": "Qwen/Qwen3-8B",
+      "base_url": "http://localhost:8000/v1",
+      "api_key_env": "VLLM_API_KEY",
+      "extra_body": {"chat_template_kwargs": {"enable_thinking": false}}
+    },
+    "memory": "agent",
+    "judge": "agent",
+    "probe": "agent"
+  },
+  "cache_dir": "cache",
+  "workers": 32,
+  "worlds": 30,
+  "conds": ["consistent", "neutral", "conflict"],
+  "feedbacks": ["visible", "hidden"],
+  "per_cell": 1,
+  "world_seed": 1,
+  "loop": {"frameworks": ["frozen", "dc", "anchored"], "rounds": 30, "seeds": [0, 1],
+           "probe_every": 1, "temperature": 0.7, "drift_round": 16, "drift_feedbacks": ["visible"]}
+}

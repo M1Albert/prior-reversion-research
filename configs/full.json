@@ -1,0 +1,27 @@
+{
+  "name": "full-qwen3-8b",
+  "models": {
+    "agent": {
+      "model": "Qwen/Qwen3-8B",
+      "base_url": "http://localhost:8000/v1",
+      "api_key_env": "VLLM_API_KEY",
+      "extra_body": {"chat_template_kwargs": {"enable_thinking": false}}
+    },
+    "memory": "agent",
+    "judge": "agent",
+    "probe": {"model": "REPLACE_WITH_A_STRONG_MODEL", "base_url": "https://api.openai.com/v1",
+              "api_key_env": "OPENAI_API_KEY"}
+  },
+  "cache_dir": "cache",
+  "workers": 32,
+  "worlds": 50,
+  "conds": ["consistent", "neutral", "conflict"],
+  "feedbacks": ["visible", "hidden"],
+  "per_cell": 1,
+  "world_seed": 0,
+  "prior": {"samples": 10, "temperature": 0.7},
+  "probe_val": {"worlds": 30},
+  "ops": {"samples": 5, "temperature": 0.7, "rewrite_worlds": 25, "rewrite_frameworks": ["dc", "ace"]},
+  "loop": {"frameworks": ["frozen", "dc", "ace", "ace_dedup", "anchored"], "rounds": 30, "seeds": [0, 1, 2],
+           "probe_every": 1, "temperature": 0.7, "drift_round": null}
+}

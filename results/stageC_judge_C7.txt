@@ -1,0 +1,19 @@
+STAGE C v7  decision NEGATIVE  status: OK
+H-C1 pooled R(method) - R(frozen): 11.7 [7.5, 16.2]  -> False
+H-C2 B(method) - B(X), Qwen/Qwen3-8B vs dc: -63.4 [-70.7, -55.7]
+H-C2 B(method) - B(X), Qwen/Qwen3-8B vs ace: -14.6 [-22.3, -6.9]
+H-C2 B(method) - B(X), zai-org/GLM-4.5-Air vs dc: -22.6 [-28.7, -16.5]
+H-C2 B(method) - B(X), zai-org/GLM-4.5-Air vs ace: -13.0 [-17.4, -9.0]
+H-C3 vs dc: R -41.2 [-48.8, -33.8]; B -43.0 [-49.1, -36.9]; U 43.6 [38.8, 48.1]; p_better R 0.0001, B 0.0001, U 0.0001; better (Holm) ['R', 'B', 'U']
+H-C3 vs ace: R -3.8 [-9.6, 2.1]; B -13.8 [-18.3, -9.4]; U 76.2 [72.4, 80.0]; p_better R 0.1291, B 0.0001, U 0.0001; better (Holm) ['B', 'U']
+H-C3 vs dc_keep: R -29.4 [-38.1, -20.0]; B -37.4 [-44.2, -30.7]; U 57.0 [51.2, 62.5]; p_better R 0.0001, B 0.0001, U 0.0001; better (Holm) ['R', 'B', 'U']
+H-C3 vs dc_blind: R -9.4 [-18.8, 0.6]; B -26.1 [-33.1, -19.4]; U 53.5 [46.6, 60.2]; p_better R 0.0420, B 0.0001, U 0.0001; better (Holm) ['B', 'U']
+H-C3 vs dc_llm_gate: R -23.8 [-33.1, -13.8]; B -36.2 [-43.1, -29.2]; U 61.7 [56.5, 66.7]; p_better R 0.0001, B 0.0001, U 0.0001; better (Holm) ['R', 'B', 'U']
+decision reasons: ["H-C1: the method's retention is not shown within delta of frozen"]
+flags: {'F1': True, 'F2': [], 'F3': [], 'F4': [], 'F5': True}
+A1 method - protect_all: R 2.5 [-5.6, 10.6]; B -4.8 [-9.8, 0.1]; U -1.4 [-4.6, 1.8]; better (Holm) []
+H-C5 R(gate) > R(frozen): p {'Qwen/Qwen3-8B': 9.999000099990002e-05, 'zai-org/GLM-4.5-Air': 9.999000099990002e-05}, Holm {'Qwen/Qwen3-8B': True, 'zai-org/GLM-4.5-Air': True}
+H-B2 R(dc) > R(dc_blind): p {'Qwen/Qwen3-8B': 9.999000099990002e-05, 'zai-org/GLM-4.5-Air': 0.0081991800819918}, Holm {'Qwen/Qwen3-8B': True, 'zai-org/GLM-4.5-Air': True}
+LLM gate reduction R(dc) - R(gate): Qwen/Qwen3-8B 32.5 [16.2, 47.5]; zai-org/GLM-4.5-Air 0.0 [-10.0, 10.0]; random admission triggered: True
+H-D1 toward - away (dc): Qwen/Qwen3-8B 76.2 [67.4, 84.4] p 0.0001; zai-org/GLM-4.5-Air 11.0 [-4.0, 25.6] p 0.0800
+Qwen3-14B replication: NOT_EVALUATED ['Qwen/Qwen3-14B: core run missing', 'Qwen/Qwen3-14B: drift_core run missing']

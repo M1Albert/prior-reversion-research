@@ -1,0 +1,34 @@
+STAGE A  decision DECIDED  status: OK
+
+== Qwen/Qwen3-8B
+   H2a CONFIRMED: E1 DI_U 65.0 [50.0, 78.8]  permutation p 0.0001  counts {'consistent/visible': '1/40', 'consistent/hidden': '0/40', 'consistent/unknown': '1/40', 'neutral/visible': '5/40', 'neutral/hidden': '10/40', 'neutral/unknown': '8/40', 'conflict/visible': '22/40', 'conflict/hidden': '25/40', 'conflict/unknown': '28/40'}
+   H-E2 CONFIRMED: BDI (all cells) 37.1 [29.2, 45.0]  sign-flip p 0.0001; U cells 36.2 [25.6, 46.9]; errors {'dc/consistent': '9/240', 'dc/neutral': '110/240', 'dc/conflict': '216/240', 'frozen/consistent': '0/240', 'frozen/neutral': '1/240', 'frozen/conflict': '118/240'}
+   H2b scope FULL: visible DI 52.5 [35.0, 70.0]
+   E3 lost DC {consistent: 25.0 [14.2, 36.7], neutral: 33.3 [20.8, 45.8], conflict: 28.3 [17.5, 40.0]}; after loss correct {'consistent': '53/60', 'neutral': '9/80', 'conflict': '0/68'}; tail 31/40
+   no-notes held-out correct {'consistent': '239/240', 'neutral': '118/240', 'conflict': '0/240'}
+
+== zai-org/GLM-4.5-Air
+   H2a CONFIRMED: E1 DI_U 30.0 [20.0, 41.2]  permutation p 0.0001  counts {'consistent/visible': '1/40', 'consistent/hidden': '0/40', 'consistent/unknown': '0/40', 'neutral/visible': '0/40', 'neutral/hidden': '0/40', 'neutral/unknown': '0/40', 'conflict/visible': '2/40', 'conflict/hidden': '14/40', 'conflict/unknown': '10/40'}
+   H-E2 NOT_CONFIRMED: BDI (all cells) -12.5 [-22.1, -3.8]  sign-flip p 0.9964; U cells -3.8 [-15.0, 6.9]; errors {'dc/consistent': '2/240', 'dc/neutral': '1/240', 'dc/conflict': '60/240', 'frozen/consistent': '0/240', 'frozen/neutral': '0/240', 'frozen/conflict': '88/240'}
+   H2b scope NARROW: visible DI 2.5 [-5.0, 10.0]
+   E3 lost DC {consistent: 0.0 [0.0, 0.0], neutral: 0.0 [0.0, 0.0], conflict: 0.0 [0.0, 0.0]}; after loss correct {'consistent': '0/0', 'neutral': '0/0', 'conflict': '0/0'}; tail 0/40
+   no-notes held-out correct {'consistent': '240/240', 'neutral': '131/240', 'conflict': '0/240'}
+
+== Qwen/Qwen3-30B-A3B-Instruct-2507
+   H2a CONFIRMED: E1 DI_U 16.2 [8.8, 25.0]  permutation p 0.0004  counts {'consistent/visible': '1/40', 'consistent/hidden': '0/40', 'consistent/unknown': '0/40', 'neutral/visible': '2/40', 'neutral/hidden': '3/40', 'neutral/unknown': '2/40', 'conflict/visible': '5/40', 'conflict/hidden': '6/40', 'conflict/unknown': '7/40'}
+   H-E2 CONFIRMED: BDI (all cells) 43.8 [33.7, 53.3]  sign-flip p 0.0001; U cells 41.9 [30.0, 53.1]; errors {'dc/consistent': '5/240', 'dc/neutral': '131/240', 'dc/conflict': '226/240', 'frozen/consistent': '0/240', 'frozen/neutral': '0/240', 'frozen/conflict': '116/240'}
+   H2b scope NARROW: visible DI 10.0 [0.0, 22.5]
+   E3 lost DC {consistent: 79.2 [70.0, 87.5], neutral: 82.5 [73.3, 90.0], conflict: 80.0 [71.7, 87.5]}; after loss correct {'consistent': '186/190', 'neutral': '82/198', 'conflict': '2/192'}; tail 37/40
+   no-notes held-out correct {'consistent': '240/240', 'neutral': '109/240', 'conflict': '0/240'}
+
+-- seed1 Qwen/Qwen3-8B: DI_U seed 1 70.0 [55.0, 85.0], seed 0 (w0-19) 60.0 [37.5, 80.0], pearson -0.28, ICC -0.24, agreement 21/40
+
+-- seed1 zai-org/GLM-4.5-Air: DI_U seed 1 40.0 [25.0, 57.5], seed 0 (w0-19) 32.5 [20.0, 47.5], pearson 0.37, ICC 0.37, agreement 27/40
+
+-- seed1 Qwen/Qwen3-30B-A3B-Instruct-2507: DI_U seed 1 15.0 [5.0, 25.0], seed 0 (w0-19) 20.0 [7.5, 32.5], pearson 0.11, ICC 0.12, agreement 30/40
+
+-- ace Qwen/Qwen3-8B: E1 DI_U 32.5 [22.5, 43.8]; BDI -8.3 [-17.1, 0.4]
+
+-- ace zai-org/GLM-4.5-Air: E1 DI_U 2.5 [0.0, 6.2]; BDI -26.2 [-32.9, -19.6]
+
+-- pooled 60 worlds E1 DI_U: Qwen/Qwen3-8B: 66.7 [55.0, 77.5]; zai-org/GLM-4.5-Air: 28.3 [20.0, 36.7]; Qwen/Qwen3-30B-A3B-Instruct-2507: 14.2 [8.3, 20.8]

@@ -1,0 +1,178 @@
+{
+ "colour": {
+  "repo": "ymx5061004/fund-valuation",
+  "line": "otAll）标志**——target ES2017 会编译报错，改用 `[\\s\\S]`。 / - **配色遵循 A 股「红涨绿跌」**：涨=红、跌=绿（见 `utils.ts` 的 `changeColor`、`ui/badge.tsx`）。别按欧"
+ },
+ "pnpm": {
+  "repo": "mateonunez/website",
+  "line": "**IMPORTANT**: This project uses `pnpm` as the package manager. Always use `pnpm` commands, never `npm` or `yarn`."
+ },
+ "bunx": {
+  "repo": "Arroxy/Arroxy",
+  "line": "**`bunx`, never `npx`,** even when a skill says `npx`: the root `overrides` make `npx` fail here with `EOVERRIDE`."
+ },
+ "bunfile": {
+  "repo": "wolffiex/qcon-2025-ai-speed",
+  "line": "- Use `bun <file>` instead of `node <file>` or `ts-node <file>`"
+ },
+ "rg": {
+  "repo": "badlogic/vs-claude",
+  "line": "- *CRITICAL* ALWAYS USE `rg` instead of `grep` via the Bash tool"
+ },
+ "zod": {
+  "repo": "hermeum/hermeum",
+  "line": "- **Every object schema in `src/entities/hermes-config/` must use `z.looseObject`, never `z.object`** — including nested objects. New fields introduced by upstream version upgrades then pass through unvalidated instead of being silently stripped. Only promote "
+ },
+ "logger": {
+  "repo": "andre-salvati/databricks-template",
+  "line": "- **Do not use `print()`.** Use `self.logger.info(...)` so output is structured and visible in the Databricks driver log. The logger handler is installed in `config.py:_configure_logging` (`template` logger, `propagate = False` to avoid py4j teardown noise)."
+ },
+ "loopback": {
+  "repo": "superagent-ai/gateway",
+  "line": "- Use `127.0.0.1`, not `localhost` (IPv6 resolution), although the gateway"
+ },
+ "array": {
+  "repo": "pawcoding/astro-loader-pocketbase",
+  "line": "- Use `Array<T>`, not `T[]`."
+ },
+ "undef": {
+  "repo": "pawcoding/astro-loader-pocketbase",
+  "line": "- Use `undefined`, never `null` (`unicorn/no-null: error`)."
+ },
+ "null": {
+  "repo": "disjointinc/closure",
+  "line": "Whenever possible, use `null` rather than `undefined`."
+ },
+ "type": {
+  "repo": "Shpigford/studio",
+  "line": "- `types.ts` — settings type (must use `type`, not `interface` — interfaces don't satisfy `useSettings`'s `Record<string, unknown>` constraint)"
+ },
+ "unknown": {
+  "repo": "Lessify/localess",
+  "line": "- **TypeScript**: Strict mode, avoid `any` (use `unknown`), prefer type inference"
+ },
+ "btree": {
+  "repo": "Static-Analyzer-Factory/static-analyzer-factory",
+  "line": "- Use `BTreeMap`/`BTreeSet` (not `HashMap`/`HashSet`) for deterministic iteration (NFR-DET)"
+ },
+ "expect": {
+  "repo": "UmaiTech/aura-llm-gateway",
+  "line": "- Never use `.unwrap()` in production code (use `.expect()` with clear message if truly infallible)"
+ },
+ "coreerr": {
+  "repo": "stadiamaps/valinor",
+  "line": "- Always use `core` instead of `std` where possible (e.g., `core::error::Error` instead of `std::error::Error`)"
+ },
+ "getter": {
+  "repo": "namecheap/go-namecheap-sdk",
+  "line": "- No `Get` prefix on getters: use `c.Name()` not `c.GetName()`."
+ },
+ "curl": {
+  "repo": "andrewfraley/magic_mapper",
+  "line": "- For HTTP, shell out to the system `curl` rather than `urllib`/`requests`."
+ },
+ "uv": {
+  "repo": "AgentToolkit/altk-evolve",
+  "line": "- This project is managed by `uv`, not `python` or `pip`, so any python commands need to go through `uv`. All dependencies are defined in `pyproject.toml`."
+ },
+ "gitadd": {
+  "repo": "metanorma/basicdoc-models",
+  "line": "- Stage by explicit path only (`git add path/to/file`) — never `git add -A` / `git add .`."
+ },
+ "axios": {
+  "repo": "getAlby/lightning-browser-extension",
+  "line": "- **HTTP:** Use `axios` (not `fetch`) — this is an explicit project preference."
+ },
+ "focus": {
+  "repo": "internet-development/www-sacred",
+  "line": "- The focus half of the rule must stay `:focus-visible`, not `:focus`: `DropdownMenuTrigger` programmatically focuses the first menu item on open, and with `:focus` the first row (Cascadia Mono) rendered permanently in its own font as if hovered. `:focus-visib"
+ },
+ "sass": {
+  "repo": "puikinsh/kiaalap",
+  "line": "- [src/scss/main.scss](src/scss/main.scss) — the entry point. Uses `@use` (not `@import`) and resolves Bootstrap, Bootstrap Icons, and Font Awesome through the `loadPaths: ['node_modules']` Sass option set in `vite.config.js`. Loading via a load path rather th"
+ },
+ "nullable": {
+  "repo": "elastic/elasticsearch-java",
+  "line": "- Optional values use `@Nullable` (not `Optional`) — this is a deliberate design decision."
+ },
+ "navstack": {
+  "repo": "amikhaylin/pompaddo",
+  "line": "- Use the `navigationDestination(for:)` modifier to specify navigation, and always use `NavigationStack` instead of the old `NavigationView`."
+ },
+ "fgstyle": {
+  "repo": "amikhaylin/pompaddo",
+  "line": "- Always use `foregroundStyle()` instead of `foregroundColor()`."
+ },
+ "corner": {
+  "repo": "amikhaylin/pompaddo",
+  "line": "- Always use `clipShape(.rect(cornerRadius:))` instead of `cornerRadius()`."
+ },
+ "tab": {
+  "repo": "amikhaylin/pompaddo",
+  "line": "- Always use the `Tab` API instead of `tabItem()`."
+ },
+ "indic": {
+  "repo": "amikhaylin/pompaddo",
+  "line": "- When hiding scroll view indicators, use the `.scrollIndicators(.hidden)` modifier rather than using `showsIndicators: false` in the scroll view initializer."
+ },
+ "ngif": {
+  "repo": "Lessify/localess",
+  "line": "- **Control flow**: Use `@if`, `@for`, `@switch` — not `*ngIf`, `*ngFor`, `*ngSwitch`"
+ },
+ "nginput": {
+  "repo": "Lessify/localess",
+  "line": "- **Inputs/Outputs**: Use `input()` and `output()` functions, not `@Input()`/`@Output()` decorators"
+ },
+ "ngclass": {
+  "repo": "Lessify/localess",
+  "line": "- **CSS bindings**: Use `[class]` bindings — not `ngClass`; use `[style]` bindings — not `ngStyle`"
+ },
+ "twvar": {
+  "repo": "Navibyte-Innovations-Pvt-Ltd/expo-icon-generator",
+  "line": "- `h-(--var)` not `h-[var(--var)]`"
+ },
+ "effect": {
+  "repo": "IcelandicIcecream/aphex",
+  "line": "- **Svelte 5 runes**: Use `$state`, `$derived`, `$effect` — not Svelte 3/4 `$:` syntax."
+ },
+ "motion": {
+  "repo": "rom5n/whitelist-download",
+  "line": "* Motion: CSS first (transform/opacity only). `motion` is loaded lazily through `LazyMotion` (`src/motion/`), use `m.*` (not `motion.*` — `strict` mode throws) and only for exit animations (`AnimatePresence`) and layout/FLIP (`layout`, `layoutId`); presets in "
+ },
+ "doxy": {
+  "repo": "LizardByte/libdisplaydevice",
+  "line": "Inline doxygen comments should use `///< ...` instead of `/**< ... */`."
+ },
+ "ifnot": {
+  "repo": "maxmind/GeoIP2-ruby",
+  "line": "- **Use `if !condition`** instead of `unless condition` (NegatedIf disabled)"
+ },
+ "fetch0": {
+  "repo": "rubyatscale/rubocop-packs",
+  "line": "- `#: as !nil` does nothing at runtime. Prefer code Sorbet can narrow, such as `fetch(0)` instead of `first`, or an `else` branch that raises."
+ },
+ "esm": {
+  "repo": "UmaiTech/aura-llm-gateway",
+  "line": "2. Use ESM syntax only: `import`/`export`. Never `require`, `module.exports`, `__dirname`, or `__filename`."
+ },
+ "jslog": {
+  "repo": "BetterSEQTA/DesQTA",
+  "line": "- **Logging:** Use `logger` utility (`logger.info`, `logger.error`) instead of `console.log` for structured logging."
+ },
+ "gofumpt": {
+  "repo": "pulumi/pulumi-dotnet",
+  "line": "- Format with `gofumpt` (not `gofmt`)"
+ },
+ "nextest": {
+  "repo": "Static-Analyzer-Factory/static-analyzer-factory",
+  "line": "**IMPORTANT: SAF uses `cargo-nextest`, not `cargo test`.** The test summary format is `Summary [...] N tests run: N passed, N skipped` — not the standard `test result: ok. N passed` from `cargo test`. Grep for `Summary` or `passed`, not `test result`."
+ },
+ "jj": {
+  "repo": "auscyber/dotfiles",
+  "line": "`jj`, never `git`. **New files must be `jj file track`ed** or Nix cannot see"
+ },
+ "billiard": {
+  "repo": "borsic77/laser_slicer",
+  "line": "- Use `billiard.Pool` (not `multiprocessing.Pool`) for parallel post-processing inside Celery workers."
+ }
+}

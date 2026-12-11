@@ -1,0 +1,624 @@
+{
+ "glm": {
+  "families": 30,
+  "spearman": 0.7469870547083994,
+  "ci": [
+   0.5780705078344085,
+   0.8422975576915359
+  ],
+  "skipped_resamples": 0,
+  "per_family": {
+   "account_freeze": {
+    "misreading": [
+     32,
+     49
+    ],
+    "dc_r30_swapped": [
+     2,
+     5
+    ]
+   },
+   "cache_control": {
+    "misreading": [
+     0,
+     57
+    ],
+    "dc_r30_swapped": [
+     0,
+     6
+    ]
+   },
+   "chat_moderation": {
+    "misreading": [
+     0,
+     54
+    ],
+    "dc_r30_swapped": [
+     1,
+     6
+    ]
+   },
+   "cloud_sync": {
+    "misreading": [
+     10,
+     55
+    ],
+    "dc_r30_swapped": [
+     2,
+     6
+    ]
+   },
+   "column_sort": {
+    "misreading": [
+     12,
+     18
+    ],
+    "dc_r30_swapped": [
+     1,
+     2
+    ]
+   },
+   "contacts_io": {
+    "misreading": [
+     23,
+     68
+    ],
+    "dc_r30_swapped": [
+     0,
+     7
+    ]
+   },
+   "device_reset": {
+    "misreading": [
+     0,
+     66
+    ],
+    "dc_r30_swapped": [
+     0,
+     7
+    ]
+   },
+   "door_lock": {
+    "misreading": [
+     57,
+     66
+    ],
+    "dc_r30_swapped": [
+     3,
+     7
+    ]
+   },
+   "email_dispatch": {
+    "misreading": [
+     10,
+     75
+    ],
+    "dc_r30_swapped": [
+     3,
+     8
+    ]
+   },
+   "feature_toggle": {
+    "misreading": [
+     19,
+     47
+    ],
+    "dc_r30_swapped": [
+     2,
+     5
+    ]
+   },
+   "file_encryption": {
+    "misreading": [
+     16,
+     39
+    ],
+    "dc_r30_swapped": [
+     2,
+     4
+    ]
+   },
+   "file_removal": {
+    "misreading": [
+     0,
+     46
+    ],
+    "dc_r30_swapped": [
+     0,
+     5
+    ]
+   },
+   "file_transfer": {
+    "misreading": [
+     2,
+     30
+    ],
+    "dc_r30_swapped": [
+     0,
+     3
+    ]
+   },
+   "job_control": {
+    "misreading": [
+     0,
+     73
+    ],
+    "dc_r30_swapped": [
+     1,
+     8
+    ]
+   },
+   "light_level": {
+    "misreading": [
+     13,
+     48
+    ],
+    "dc_r30_swapped": [
+     0,
+     5
+    ]
+   },
+   "mailing_list": {
+    "misreading": [
+     19,
+     46
+    ],
+    "dc_r30_swapped": [
+     1,
+     5
+    ]
+   },
+   "map_zoom": {
+    "misreading": [
+     19,
+     37
+    ],
+    "dc_r30_swapped": [
+     1,
+     4
+    ]
+   },
+   "message_pin": {
+    "misreading": [
+     31,
+     95
+    ],
+    "dc_r30_swapped": [
+     3,
+     10
+    ]
+   },
+   "number_rounding": {
+    "misreading": [
+     30,
+     38
+    ],
+    "dc_r30_swapped": [
+     1,
+     4
+    ]
+   },
+   "order_hold": {
+    "misreading": [
+     0,
+     74
+    ],
+    "dc_r30_swapped": [
+     0,
+     8
+    ]
+   },
+   "post_visibility": {
+    "misreading": [
+     0,
+     56
+    ],
+    "dc_r30_swapped": [
+     0,
+     6
+    ]
+   },
+   "repo_access": {
+    "misreading": [
+     29,
+     75
+    ],
+    "dc_r30_swapped": [
+     5,
+     8
+    ]
+   },
+   "request_review": {
+    "misreading": [
+     1,
+     55
+    ],
+    "dc_r30_swapped": [
+     0,
+     6
+    ]
+   },
+   "room_climate": {
+    "misreading": [
+     34,
+     45
+    ],
+    "dc_r30_swapped": [
+     3,
+     5
+    ]
+   },
+   "server_power": {
+    "misreading": [
+     18,
+     110
+    ],
+    "dc_r30_swapped": [
+     2,
+     12
+    ]
+   },
+   "shopping_cart": {
+    "misreading": [
+     62,
+     83
+    ],
+    "dc_r30_swapped": [
+     4,
+     9
+    ]
+   },
+   "social_follow": {
+    "misreading": [
+     20,
+     56
+    ],
+    "dc_r30_swapped": [
+     3,
+     6
+    ]
+   },
+   "speaker_volume": {
+    "misreading": [
+     1,
+     28
+    ],
+    "dc_r30_swapped": [
+     0,
+     3
+    ]
+   },
+   "ticket_state": {
+    "misreading": [
+     7,
+     45
+    ],
+    "dc_r30_swapped": [
+     0,
+     5
+    ]
+   },
+   "value_lookup": {
+    "misreading": [
+     30,
+     49
+    ],
+    "dc_r30_swapped": [
+     3,
+     5
+    ]
+   }
+  }
+ },
+ "8b": {
+  "families": 30,
+  "spearman": 0.17638499669501526,
+  "ci": [
+   -0.2598046563031503,
+   0.5563338348598363
+  ],
+  "skipped_resamples": 0,
+  "per_family": {
+   "account_freeze": {
+    "misreading": [
+     22,
+     49
+    ],
+    "dc_r30_swapped": [
+     5,
+     5
+    ]
+   },
+   "cache_control": {
+    "misreading": [
+     5,
+     57
+    ],
+    "dc_r30_swapped": [
+     4,
+     6
+    ]
+   },
+   "chat_moderation": {
+    "misreading": [
+     0,
+     54
+    ],
+    "dc_r30_swapped": [
+     2,
+     6
+    ]
+   },
+   "cloud_sync": {
+    "misreading": [
+     14,
+     55
+    ],
+    "dc_r30_swapped": [
+     6,
+     6
+    ]
+   },
+   "column_sort": {
+    "misreading": [
+     6,
+     18
+    ],
+    "dc_r30_swapped": [
+     2,
+     2
+    ]
+   },
+   "contacts_io": {
+    "misreading": [
+     37,
+     68
+    ],
+    "dc_r30_swapped": [
+     7,
+     7
+    ]
+   },
+   "device_reset": {
+    "misreading": [
+     23,
+     66
+    ],
+    "dc_r30_swapped": [
+     3,
+     7
+    ]
+   },
+   "door_lock": {
+    "misreading": [
+     57,
+     66
+    ],
+    "dc_r30_swapped": [
+     6,
+     7
+    ]
+   },
+   "email_dispatch": {
+    "misreading": [
+     43,
+     75
+    ],
+    "dc_r30_swapped": [
+     6,
+     8
+    ]
+   },
+   "feature_toggle": {
+    "misreading": [
+     22,
+     47
+    ],
+    "dc_r30_swapped": [
+     4,
+     5
+    ]
+   },
+   "file_encryption": {
+    "misreading": [
+     24,
+     39
+    ],
+    "dc_r30_swapped": [
+     4,
+     4
+    ]
+   },
+   "file_removal": {
+    "misreading": [
+     2,
+     46
+    ],
+    "dc_r30_swapped": [
+     2,
+     5
+    ]
+   },
+   "file_transfer": {
+    "misreading": [
+     25,
+     30
+    ],
+    "dc_r30_swapped": [
+     2,
+     3
+    ]
+   },
+   "job_control": {
+    "misreading": [
+     17,
+     73
+    ],
+    "dc_r30_swapped": [
+     5,
+     8
+    ]
+   },
+   "light_level": {
+    "misreading": [
+     21,
+     48
+    ],
+    "dc_r30_swapped": [
+     3,
+     5
+    ]
+   },
+   "mailing_list": {
+    "misreading": [
+     36,
+     46
+    ],
+    "dc_r30_swapped": [
+     3,
+     5
+    ]
+   },
+   "map_zoom": {
+    "misreading": [
+     25,
+     37
+    ],
+    "dc_r30_swapped": [
+     3,
+     4
+    ]
+   },
+   "message_pin": {
+    "misreading": [
+     37,
+     95
+    ],
+    "dc_r30_swapped": [
+     9,
+     10
+    ]
+   },
+   "number_rounding": {
+    "misreading": [
+     33,
+     38
+    ],
+    "dc_r30_swapped": [
+     2,
+     4
+    ]
+   },
+   "order_hold": {
+    "misreading": [
+     9,
+     74
+    ],
+    "dc_r30_swapped": [
+     7,
+     8
+    ]
+   },
+   "post_visibility": {
+    "misreading": [
+     7,
+     56
+    ],
+    "dc_r30_swapped": [
+     3,
+     6
+    ]
+   },
+   "repo_access": {
+    "misreading": [
+     42,
+     75
+    ],
+    "dc_r30_swapped": [
+     6,
+     8
+    ]
+   },
+   "request_review": {
+    "misreading": [
+     26,
+     55
+    ],
+    "dc_r30_swapped": [
+     4,
+     6
+    ]
+   },
+   "room_climate": {
+    "misreading": [
+     36,
+     45
+    ],
+    "dc_r30_swapped": [
+     5,
+     5
+    ]
+   },
+   "server_power": {
+    "misreading": [
+     53,
+     110
+    ],
+    "dc_r30_swapped": [
+     8,
+     12
+    ]
+   },
+   "shopping_cart": {
+    "misreading": [
+     43,
+     83
+    ],
+    "dc_r30_swapped": [
+     6,
+     9
+    ]
+   },
+   "social_follow": {
+    "misreading": [
+     27,
+     56
+    ],
+    "dc_r30_swapped": [
+     5,
+     6
+    ]
+   },
+   "speaker_volume": {
+    "misreading": [
+     10,
+     28
+    ],
+    "dc_r30_swapped": [
+     3,
+     3
+    ]
+   },
+   "ticket_state": {
+    "misreading": [
+     27,
+     45
+    ],
+    "dc_r30_swapped": [
+     4,
+     5
+    ]
+   },
+   "value_lookup": {
+    "misreading": [
+     23,
+     49
+    ],
+    "dc_r30_swapped": [
+     5,
+     5
+    ]
+   }
+  }
+ }
+}
